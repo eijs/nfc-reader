@@ -1,0 +1,184 @@
+
+=== 第 1 页 ===
+医废芯片箱包技术文档
+一、读取芯片内容
+1.将chip.aar文件拷贝到项目libs文件夹中
+2.在build.gradle配置文件中添加依赖：
+dependencies{
+implementationfiles('libs/chip.aar')
+}
+3.在AndroidManifest.xml中申请NFC权限
+<uses-permissionandroid:name="android.permission.NFC"/>
+4.在Activity中创建NfcUtils实例
+NfcUtilsnfcUtils=newNfcUtils(MainActivity.this);
+5.在Activity中重写onResume（）、onPause（）方法
+@Override
+protectedvoidonResume(){
+super.onResume();
+
+=== 第 2 页 ===
+nfcUtils.enableForegroundDispatch();
+}
+@Override
+protectedvoidonPause(){
+super.onPause();
+nfcUtils.disableForegroundDispatch();
+}
+6.在Activity中重写onNewIntent（）方法，读取芯片内容
+@Override
+protectedvoidonNewIntent(Intentintent){
+super.onNewIntent(intent);
+Stringresult=nfcUtils.readMifareUltralignt(intent);
+}
+二、芯片相关API
+接口地址：http://yf2.cdszxjc.com:60001
+
+=== 第 3 页 ===
+接入流程
+1、登录接口
+1.1接口地址
+/apiuser/login
+1.2请求参数
+参数名 类型 描述
+name String 用户名
+pwd String需要加密，加密方式为
+HmacMd5，key为cds
+1.3入参json示例
+name=adc&pwd=64d53bde5d769763153159245c619185
+1.4返参与示例
+参数名 返回值描述 描述
+successtrue:登录成功
+false:登录失败状态码
+msg
+js
+list
+obj 返回参数返回信息（需要把其中的
+token代入下面所有接口的
+header中）
+返参json示例：
+{
+"success":true,
+"msg":"",
+"obj":{
+"yonghuid":11891,
+
+=== 第 4 页 ===
+"dongjie":"启用",
+"cuowushu":null,
+"cuowuriqi":null,
+"xingming":"",
+"shangchuanfangshi":null,
+"token":"ey/+w//+a2+H4QuqAp03RPM89rNcjZCCVba3wSlLF0A=",
+"debug":true,
+"powerstring":[
+]
+},
+"list":null,
+"js":""
+}
+2、查询芯片信息
+11.1接口地址
+/apinfcmanage/getNfcDetail
+11.2请求参数
+参数名 类型 描述
+token headers Token令牌（登录接口获取）
+xinpianneirong String 30位芯片内容
+nfckey String 芯片授权密钥
+11.3入参示例（键值对方式上传）
+11.4返参与示例
+参数名 返回值描述 描述
+successtrue:绑定成功
+false:绑定失败状态码
+msg {"success":"true","msg":"ok"}状态信息
+objstate:芯片状态(0禁用，1启用)
+xiangbaobianhao:当前绑定的箱包码
+daoqiriqi:芯片服务到期时间返回数据
+返参json示例：
+{
+
+=== 第 5 页 ===
+"success":true,
+"msg":"OK",
+"obj":{
+"state":1,
+"xiangbaobianhao":"5113021423000058730A",
+"daoqiriqi":"2023/6/170:00:00"
+},
+"list":"",
+"js":""
+}
+3、芯片绑定箱包码
+10.1接口地址
+/apinfcmanage/bindNfc
+10.2请求参数
+参数名 类型 描述
+token headers Token令牌（登录接口获取）
+xinpianneirong String 30位芯片内容
+xiangbaobianhao String 箱包码
+nfckey String 芯片授权密钥
+10.3入参示例（键值对方式上传）
+10.4返参与示例
+参数名 返回值描述 描述
+successtrue:绑定成功
+false:绑定失败状态码
+msg{"success":"true","msg":"绑定成
+功"}状态信息
+
+=== 第 6 页 ===
+objxiangbaobianhao:当前绑定的箱包码
+daoqiriqi:芯片服务到期时间返回数据
+返参json示例：
+{
+"success":true,
+"msg":"绑定成功",
+"obj":{
+"xiangbaobianhao":"5113021423000058733A",
+"daoqiriqi":"2023/6/170:00:00",
+"nfcid":8980
+},
+"list":"",
+"js":"OK"
+}
+4、芯片箱包捆绑入库
+5.1接口地址
+/wqm/medicalFixateDevice/bagBindingWarehouIn.do?putinStr=xxx
+5.2请求参数
+参数名 类型 描述
+token headers Token令牌（登录接口获取）
+putinStr Jsonbarcode 医废条码，20位唯一医废条码
+warehousingTime入库操作时间(yyyy-MM-dd
+HH:mm:ss)
+transBin 箱包码（纸质箱包码必传）
+xinpianhao 30位芯片内容（芯片箱包必传）
+5.3入参json示例
+{
+"barcode":"5101070100000000001A",
+"warehousingTime":"2023-06-0109:45:22",
+"transBin":"",
+"xinpianhao":"FBBDAACBABJJJJJH=CACCAJBD=D?AA",
+}
+5.4返参与示例
+参数名 返回值描述 描述
+
+=== 第 7 页 ===
+code0:查询成功
+10005:查询失败状态码
+error_msg{"code":"0","err_msg":"putinsuccess"}
+{"code":"10005","err_msg":"箱包已出库"}
+{"code":"10005","err_msg":"参数无效"}
+{"code":"10005","err_msg":"没有需要入库的医废"}
+{"code":"10005","err_msg":"服务异常"}状态信息
+datacode=0时,data返回:operationID（操作码），
+barcode（医废条码），transBin（周转箱码）返回数据
+返参json示例：
+{
+"code":"0",
+"error_msg":"putinsuccess",
+"data":{
+"operationID":"4157926",
+"barcode":"5113021423000058690A",
+"luggageID":772603,
+"transBin":"5113021423000058736A",
+"type":2
+}
+}

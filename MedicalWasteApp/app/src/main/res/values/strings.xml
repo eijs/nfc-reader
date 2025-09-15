@@ -1,0 +1,75 @@
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">医废芯片读取</string>
+    
+    <!-- 主界面 -->
+    <string name="title_main">医废芯片读取模块</string>
+    <string name="nfc_status">NFC状态：</string>
+    <string name="nfc_enabled">已启用</string>
+    <string name="nfc_disabled">未启用</string>
+    <string name="nfc_not_supported">设备不支持NFC</string>
+    <string name="nfc_detecting">检测中...</string>
+    
+    <!-- 登录相关 -->
+    <string name="login_title">用户登录</string>
+    <string name="username_hint">用户名</string>
+    <string name="password_hint">密码</string>
+    <string name="btn_login">登录</string>
+    <string name="login_success">登录成功</string>
+    <string name="login_failed">登录失败</string>
+    <string name="please_login_first">请先登录</string>
+    
+    <!-- 芯片操作 -->
+    <string name="chip_operation_title">芯片操作</string>
+    <string name="chip_read_instruction">请将NFC芯片靠近设备进行读取</string>
+    <string name="chip_content_label">芯片内容：</string>
+    <string name="chip_content_empty">未读取</string>
+    <string name="btn_query_chip">查询芯片</string>
+    <string name="btn_bind_chip">绑定箱包</string>
+    <string name="btn_storage">入库操作</string>
+    <string name="box_code_hint">箱包码（绑定时填写）</string>
+    
+    <!-- 操作结果 -->
+    <string name="operation_log_title">操作日志</string>
+    <string name="waiting_operation">等待操作...</string>
+    <string name="chip_read_success">芯片读取成功</string>
+    <string name="chip_read_failed">芯片读取失败</string>
+    <string name="chip_query_success">芯片查询成功</string>
+    <string name="chip_query_failed">芯片查询失败</string>
+    <string name="chip_bind_success">芯片绑定成功</string>
+    <string name="chip_bind_failed">芯片绑定失败</string>
+    <string name="storage_success">入库操作成功</string>
+    <string name="storage_failed">入库操作失败</string>
+    
+    <!-- 错误信息 -->
+    <string name="error_network">网络连接失败</string>
+    <string name="error_server">服务器错误</string>
+    <string name="error_invalid_input">输入信息无效</string>
+    <string name="error_chip_not_read">请先读取芯片</string>
+    <string name="error_box_code_empty">请输入箱包码</string>
+    
+    <!-- NFC相关提示 -->
+    <string name="nfc_enable_prompt">请在设置中启用NFC功能</string>
+    <string name="nfc_read_prompt">请将芯片靠近设备背面</string>
+    <string name="nfc_read_timeout">芯片读取超时</string>
+    
+    <!-- 通用 -->
+    <string name="loading">加载中...</string>
+    <string name="success">成功</string>
+    <string name="failed">失败</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="retry">重试</string>
+    
+    <!-- 芯片状态 -->
+    <string name="chip_status_unbound">未绑定</string>
+    <string name="chip_status_bound">已绑定</string>
+    <string name="chip_status_stored">已入库</string>
+    
+    <!-- 医废类型 -->
+    <string name="waste_type_infectious">感染性废物</string>
+    <string name="waste_type_pathological">病理性废物</string>
+    <string name="waste_type_sharp">损伤性废物</string>
+    <string name="waste_type_pharmaceutical">药物性废物</string>
+    <string name="waste_type_chemical">化学性废物</string>
+</resources>

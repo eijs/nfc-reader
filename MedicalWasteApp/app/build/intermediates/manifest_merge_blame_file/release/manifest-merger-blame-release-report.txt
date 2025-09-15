@@ -1,0 +1,182 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.medicalwaste.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml
+10
+11    <!-- NFC权限 -->
+12    <uses-permission android:name="android.permission.NFC" />
+12-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:6:5-62
+12-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:6:22-59
+13    <!-- 网络权限 -->
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:8:5-67
+14-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:8:22-64
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:9:5-79
+15-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:9:22-76
+16
+17    <!-- NFC功能要求 -->
+18    <uses-feature
+18-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:12:5-14:35
+19        android:name="android.hardware.nfc"
+19-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:13:9-44
+20        android:required="true" />
+20-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:14:9-32
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.medicalwaste.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.medicalwaste.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:16:5-51:19
+29        android:allowBackup="true"
+29-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:17:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.9.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fc452d62a030469530b05e216b4ffb58\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+31        android:icon="@mipmap/ic_launcher"
+31-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:18:9-43
+32        android:label="@string/app_name"
+32-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:19:9-41
+33        android:theme="@style/AppTheme" >
+33-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:20:9-40
+34        <activity
+34-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:22:9-50:20
+35            android:name="com.medicalwaste.app.MainActivity"
+35-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:23:13-41
+36            android:exported="true"
+36-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:24:13-36
+37            android:launchMode="singleTop" >
+37-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:25:13-43
+38            <intent-filter>
+38-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:26:13-29:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:27:17-69
+39-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:27:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:28:17-77
+41-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:28:27-74
+42            </intent-filter>
+43
+44            <!-- NFC意图过滤器 -->
+45            <intent-filter>
+45-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:32:13-35:29
+46                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+46-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:33:17-77
+46-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:33:25-74
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:17-76
+48-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:27-73
+49            </intent-filter>
+50            <intent-filter>
+50-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:37:13-40:29
+51                <action android:name="android.nfc.action.TAG_DISCOVERED" />
+51-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:38:17-76
+51-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:38:25-73
+52
+53                <category android:name="android.intent.category.DEFAULT" />
+53-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:17-76
+53-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:27-73
+54            </intent-filter>
+55            <intent-filter>
+55-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:42:13-45:29
+56                <action android:name="android.nfc.action.TECH_DISCOVERED" />
+56-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:43:17-77
+56-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:43:25-74
+57
+58                <category android:name="android.intent.category.DEFAULT" />
+58-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:17-76
+58-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:34:27-73
+59            </intent-filter>
+60
+61            <meta-data
+61-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:47:13-49:59
+62                android:name="android.nfc.action.TECH_DISCOVERED"
+62-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:48:17-66
+63                android:resource="@xml/nfc_tech_filter" />
+63-->C:\Users\Redmi\Desktop\nfc\MedicalWasteApp\app\src\main\AndroidManifest.xml:49:17-56
+64        </activity>
+65
+66        <provider
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+67            android:name="androidx.startup.InitializationProvider"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+68            android:authorities="com.medicalwaste.app.androidx-startup"
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+69            android:exported="false" >
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+70            <meta-data
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+72                android:value="androidx.startup" />
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\fa1d8ccaa81097404a06405cfd449d10\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Redmi\.gradle\caches\8.9\transforms\53d7adf3a44297c472a250310f0d7f20\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+74-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Redmi\.gradle\caches\8.9\transforms\53d7adf3a44297c472a250310f0d7f20\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+75                android:value="androidx.startup" />
+75-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Redmi\.gradle\caches\8.9\transforms\53d7adf3a44297c472a250310f0d7f20\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+78                android:value="androidx.startup" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+79        </provider>
+80
+81        <receiver
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+82            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+83            android:directBootAware="false"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+84            android:enabled="true"
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+85            android:exported="true"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+86            android:permission="android.permission.DUMP" >
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+88                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+91                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+94                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+97                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Redmi\.gradle\caches\8.9\transforms\379fe34e4f73391c7d8a7c219728f829\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+98            </intent-filter>
+99        </receiver>
+100    </application>
+101
+102</manifest>
